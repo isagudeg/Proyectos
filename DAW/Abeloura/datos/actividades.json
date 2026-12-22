@@ -1,0 +1,32 @@
+{"actividades": [
+  {
+    "titulo": "RUTA POR MONDARIZ",
+    "imagen": "../imagenes/f17.avif",
+    "descripcion": "Durante esta actividad, los participantes realizaron una ruta de senderismo de aproximadamente 12 kilómetros a través de un entorno natural mixto de bosque y montaña. A lo largo del recorrido, los scouts aprendieron a utilizar mapas de la zona y brújulas para orientarse sin ayuda de teléfonos u otros dispositivos. Se trabajaron técnicas como la triangulación de nuestra posición, la identificación de puntos de referencia y la planificación de rutas seguras. Además, se llevaron a cabo dinámicas de grupo para fomentar la toma de decisiones en equipo y la resolución de problemas en situaciones reales. Nos lo pasamos super bien y volveremos!"
+  },
+  {
+    "titulo": "CAMPAMENTO DE PRIMAVERA",
+    "imagen": "../imagenes/f13.avif",
+    "descripcion": "En este campamento de fin de semana, los scouts se enfrentaron a diferentes retos de supervivencia en la naturaleza. Aprendieron a montar refugios improvisados con materiales naturales, encender fuego sin mechero utilizando técnicas tradicionales y purificar agua para hacerla potable. También se organizaron turnos de cocina en los que los participantes prepararon sus propias comidas con recursos limitados. La actividad promovió la autonomía, la responsabilidad y la capacidad de adaptación en un entorno cambiante."
+  },
+  {
+   "titulo": "EXCURSIÓN CULTURAL A UN ENTORNO HISTÓRICO",
+    "imagen": "../imagenes/f12.avif",
+    "descripcion": "Se organizó una excursión a un entorno histórico cercano, donde los scouts pudieron conocer el patrimonio cultural de la zona. A través de una visita guiada, aprendieron sobre la historia local, la arquitectura tradicional y las costumbres de generaciones anteriores. La actividad incluyó juegos de observación y preguntas para fomentar la atención y el aprendizaje activo. Esta experiencia permitió combinar ocio y educación en un contexto diferente al habitual."
+  },
+  {
+    "titulo": "TALLER DE PRIMEROS AUXILIOS",
+    "imagen": "../imagenes/f15.avif",
+    "descripcion": "En este taller práctico, los scouts adquirieron conocimientos básicos de primeros auxilios esenciales para actuar en situaciones de emergencia. Se practicaron técnicas como la reanimación cardiopulmonar (RCP), la inmovilización de heridas, el tratamiento de quemaduras y la actuación ante atragantamientos. La actividad se desarrolló mediante simulaciones realistas que permitieron a los participantes poner en práctica lo aprendido en un entorno seguro. Este taller fomentó la responsabilidad y la preparación ante posibles accidentes."
+  },
+  {
+    "titulo": "JORNADA DE LIMPIEZA MEDIOAMBIENTAL",
+    "imagen": "../imagenes/f20.avif",
+    "descripcion": "El grupo scout participó en una actividad de limpieza de un entorno natural cercano, recogiendo residuos y clasificándolos para su correcto reciclaje. Durante la jornada, se concienció a los participantes sobre el impacto de la contaminación en la naturaleza y la importancia de mantener los espacios naturales limpios. Además, se promovieron hábitos responsables y sostenibles que pueden aplicarse en la vida diaria."
+  },
+  {
+    "titulo": "TALLER DE CONSTRUCCIÓN CON NUDOS",
+    "imagen": "../imagenes/f9.avif",
+    "descripcion": "En esta actividad, los scouts aprendieron diferentes tipos de nudos y su aplicación práctica en construcciones sencillas. Utilizando cuerdas y materiales básicos, construyeron estructuras como refugios, soportes y pequeños puentes. Se trabajaron habilidades manuales, precisión y paciencia, así como la capacidad de seguir instrucciones y colaborar con otros compañeros para lograr un objetivo común."
+  }
+]}

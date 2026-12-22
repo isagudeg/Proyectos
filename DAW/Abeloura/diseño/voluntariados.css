@@ -1,0 +1,48 @@
+
+
+main{
+    padding:20px 60px;
+}
+
+.testimonios {
+    column-count: 3;
+    column-gap: 40px;
+    padding: 20px;
+}
+
+/* Estilo que se añade al hacer clic en el nombre del voluntario para rotar la flecha */
+.rotar {
+    transform: rotate(180deg);
+}
+.voluntario i {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+/* Estilo para pantallas grandes */
+@media (min-width: 1100px){
+    .testimonios {
+        column-count: 3; /* Tres columnas para pantallas grandes */
+        column-gap: 40px;
+        padding: 20px;
+    }
+}
+
+/* Estilo para pantallas medianas */
+@media (min-width: 992px) and (max-width: 1099px) {
+    .testimonios {
+        column-count: 2; /* Dos columnas para pantallas medianas */
+        column-gap: 40px;
+        padding: 20px;
+    }
+}
+
+/* Estilo para pantallas pequeñas */
+@media (max-width: 991px) {
+    .testimonios {
+        column-count: 1; /* Una columna para pantallas pequeñas */
+        column-gap: 40px;
+        padding: 20px;
+    }
+}
+

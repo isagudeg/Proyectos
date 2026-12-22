@@ -1,0 +1,213 @@
+
+/* importar la fuente */
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;300;400;600;700&display=swap');
+
+/* Estilo para todo */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'League Spartan', sans-serif;
+}
+
+body{
+    background:#f5d0ff;
+    color:black;
+    line-height:1.6;
+}
+
+h2{
+    color:#8f1eae;
+    font-weight:800;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+p{
+    font-size: 1.25rem;
+    text-align: justify;
+}
+
+/* Estilo para los botones */
+.boton{
+    display:inline-block;
+    padding:12px 25px;
+
+    background: rgba(143,30,174,0.7);
+    color:white;
+
+    border:3px solid #8f1eae;
+    border-radius:50px;
+
+    font-weight:bold;
+    font-size:1.2rem;
+
+    text-align:center;
+
+    cursor: pointer;
+}
+
+/* Efecto al pasar el ratón */
+.boton:hover{
+    background:#8f1eae; /* más sólido al pasar el ratón */
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+header{
+    background:#8f1eae;
+    padding:20px 40px;
+    display:grid; /* Usamos grid para la cabecera */
+    grid-template-columns:auto 1fr;
+    grid-template-rows:auto auto;
+    align-items:center;
+    gap:10px;
+}
+
+
+
+/* LOGO*/
+.logo{
+    grid-row:1 / span 2; /* ocupa las dos filas */
+}
+.logo img{
+    width:300px;
+    height:auto;
+}
+
+/* Estilo para las imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.busqueda{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:15px;
+}
+
+.ayuda{
+    color:white;
+    font-weight:bold;
+    justify-content:flex-end;
+    align-items:center;
+}
+
+/* buscador */
+form{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+form input[type="text"]{
+    padding:5px 10px;
+    border-radius:10px;
+    border:none;
+}
+
+.lupa{
+    border-radius:8px;
+}
+
+
+/* MENU  */
+.menu ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+.menu{
+    grid-column: 2;
+    justify-self: center;
+    align-self: center;
+}
+.menu ul li{
+    position:relative;
+    display:inline-block;
+}
+.menu ul li a{
+    color:white;
+    font-weight:bold;
+    font-size: 1.3rem;
+    padding:10px 10px;
+    display:block;
+}
+
+/* SUBMENU */
+.menu ul li ul{
+    list-style:none;
+    display:none;
+    position:absolute;
+    top:100%;
+    left:50%;
+    transform:translateX(-50%);
+    background:rgba(143,30,174,0.7);
+    min-width:180px;
+
+}
+.menu ul li ul li a{
+    display:block;
+    padding:10px;
+    text-align:center;
+    color:white;
+}
+.menu ul li ul li{
+    width:100%;
+}
+.menu ul li:hover ul{
+    display:block;
+}
+.menu ul li a:hover{
+    background:rgba(143,30,174,0.8);
+}
+
+
+/*Responsivo: para cuando la pantalla es más pequeña */
+@media (max-width:991px){
+
+    header{
+        grid-template-columns:1fr;
+    }
+
+    .logo{
+        grid-row:auto;
+        text-align:center;
+    }
+
+    .busqueda{
+        justify-content:center;
+    }
+
+    .menu{
+        grid-column: 1;
+        justify-self: center;
+        width: 100%;
+    }
+
+    .menu ul{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .menu ul li{
+        width:100%;
+        text-align:center;
+    }
+
+    .menu ul li ul{
+        position:static;
+        transform:none;
+        width:100%;
+    }
+
+}

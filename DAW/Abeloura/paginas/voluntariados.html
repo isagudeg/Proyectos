@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!--AÑADIR MAS METAS-->
+    <meta charset="UTF-8">
+    <title>Abeloura Grupo Scout</title>
+    <link rel="stylesheet" href="../diseño/general.css">
+    <link rel="stylesheet" href="../diseño/voluntariados.css">
+</head>
+<body>
+    <header>
+        <figure class="logo"><a href="../index.html"> <img src="../imagenes/logoGrupo.avif" alt="Imagen logo Abeloura" > </a></figure>
+
+
+        <div class="busqueda">
+            <form action="pagCargando.html" method="get">
+                <input type="text" name="busqueda" placeholder="Buscar...">
+                <input type="image" src="../imagenes/lupa.png" alt="Botón de buscar" width="30" class="lupa">
+            </form>
+            <p class="ayuda"><a href="ayuda.html">Ayuda</a></p>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="sobreNosotros.html">Sobre nosotros</a>
+                    <ul>    
+                        <li><a href="sobreNosotros.html#quienesSomos">Quiénes somos</a></li>
+                        <li><a href="sobreNosotros.html#codigoEtico">Código ético</a></li>
+                        <li><a href="coordinadoras.html">Coordinadoras</a></li>
+                    </ul>
+                </li>
+                <li><a href="queHacemos.html">Qué hacemos</a>
+                    <ul>
+                        <li><a href="actividades.html">Actividades</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                    </ul>
+                </li>
+                <li><a href="voluntariados.html">Voluntariados</a>
+                    <ul>
+                        <li><a href="participar.html">Participar</a></li>
+                    </ul>
+                </li>
+                <li><a href="mas.html">Más</a>
+                    <ul>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contactanos.html">Contacto</a></li>
+                        <li><a href="donaciones.html">Donaciones</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Voluntariados</h2>
+            <p>Un voluntariado es una acción libre y solidaria en la que personas dedican su tiempo y energía para apoyar causas que mejoran la vida de otras personas, 
+                el entorno o la comunidad.</p>
+            <p>En el Grupo Scout Abeloura entendemos el voluntariado como una parte esencial de nuestra filosofía: aprender a servir antes de ser servido.</p>
+            <p>El voluntariado nos ayuda a:</p>
+            <ul>
+                <li><p>Desarrollar habilidades sociales y de liderazgo.</p></li>
+                <li><p>Vivir experiencias que transforman.</p></li>
+                <li><p>Contribuir al bienestar de nuestro entorno.</p></li>
+                <li><p>Fomentar la empatía, la responsabilidad y la cooperación.</p></li>
+            </ul>
+            <p>Ya sea ayudando a personas mayores, participando en campañas medioambientales o colaborando en eventos solidarios, el voluntariado 
+                nos enseña que las pequeñas acciones tienen un gran impacto.</p></p>
+        </section>
+
+        <h2>Testimonios de voluntarios que han participado anteriormente</h2>
+        <h3 class="voluntario">María, voluntaria desde hace 3 años. <i>  ▼</i></h3>
+        <p class="testimonios">"Mi experiencia como voluntaria en el Grupo Scout Abeloura ha sido una de las etapas más transformadoras de mi vida. Desde el primer momento entendí que el voluntariado no consiste solo en ayudar, sino en implicarse de verdad, en escuchar, en acompañar y en estar presente para quienes lo necesitan. No es algo superficial ni puntual, es un compromiso real con las personas y con la comunidad. A lo largo de las actividades, aprendí el valor del trabajo en equipo, la responsabilidad y la importancia de actuar en lugar de quedarse de brazos cruzados. Hubo momentos de cansancio, de dudas y de dificultad, pero también de satisfacción profunda al ver cómo pequeños gestos podían marcar una gran diferencia en la vida de alguien. Esta experiencia me cambió. Me hizo más consciente de las desigualdades, más agradecida por lo que tengo y, sobre todo, más comprometida con el mundo que me rodea. El Grupo Scout Abeloura no es solo un lugar donde hacer voluntariado; es una escuela de valores que te enseña a ser mejor persona cada día. Hoy puedo decir con certeza que ser voluntaria no es algo que hago, es una forma de entender la vida."</p>
+        
+        <h3 class="voluntario">Carlos, voluntario desde hace 5 años.<i>  ▼</i></h3>
+        <p class="testimonios">"Participar como voluntario en el Grupo Scout Abeloura ha sido una experiencia que me ha marcado profundamente. Al principio pensaba que venía a ayudar, pero pronto me di cuenta de que también venía a aprender, y mucho más de lo que imaginaba. Cada actividad, cada encuentro y cada persona me enseñaron algo valioso. Ser voluntario no siempre es fácil. Requiere tiempo, esfuerzo y compromiso, incluso cuando estás cansado o no te apetece. Pero precisamente ahí es donde entendí el verdadero sentido del voluntariado: estar, incluso cuando cuesta. Aprendí a trabajar en equipo, a adaptarme a situaciones difíciles y a valorar la importancia de cada pequeño gesto. Lo que más me impactó fue darme cuenta de que no hace falta hacer cosas extraordinarias para generar un cambio. A veces, simplemente escuchar, acompañar o dedicar tiempo ya significa mucho para alguien. Esa idea cambió mi forma de ver las cosas. El Grupo Scout Abeloura no solo me dio la oportunidad de ayudar, sino que me ayudó a crecer como persona. Hoy soy más consciente, más responsable y más comprometido. Para mí, el voluntariado ya no es una actividad más, es una parte fundamental de quién soy."</p>
+        
+        <a href="participar.html" class="boton">Participar</a>
+    </main>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        // Esperamos a que el documento esté listo para ejecutar el código
+        $(document).ready(function(){
+
+            $(".voluntario").hover(function(){ // Al pasar el ratón por encima de un voluntario, cambiamos el cursor a pointer
+                $(this).css("cursor", "pointer");
+            });
+
+            $(".testimonios").hide(); // Ocultamos los testimonios al cargar la página
+
+            $(".voluntario").click(function(){ // Al hacer clic en el nombre de un voluntario, mostramos u ocultamos su testimonio
+                $(this).next().slideToggle(400);
+                $(this).find("i").toggleClass("rotar"); // Rotamos el icono de flecha al hacer clic añadiendo o quitando la clase "rotar"
+            });
+
+        });
+    </script>
+</body>
+</html>
+    

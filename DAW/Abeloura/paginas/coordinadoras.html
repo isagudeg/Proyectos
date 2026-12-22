@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <!--AÑADIR MAS METAS-->
+    <title>Grupo Scout Abeloura</title>
+    
+    <link rel="stylesheet" href="../diseño/general.css">
+    <link rel="stylesheet" href="../diseño/coordinadoras.css">
+    
+</head>
+<body>
+    <header>
+        <figure class="logo"><a href="../index.html"> <img src="../imagenes/logoGrupo.avif" alt="Imagen logo Abeloura" > </a></figure>
+
+
+        <div class="busqueda">
+            <form action="pagCargando.html" method="get">
+                <input type="text" name="busqueda" placeholder="Buscar...">
+                <input type="image" src="../imagenes/lupa.png" alt="Botón de buscar" width="30" class="lupa">
+            </form>
+            <p class="ayuda"><a href="ayuda.html">Ayuda</a></p>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="sobreNosotros.html">Sobre nosotros</a>
+                    <ul>    
+                        <li><a href="sobreNosotros.html#quienesSomos">Quiénes somos</a></li>
+                        <li><a href="sobreNosotros.html#codigoEtico">Código ético</a></li>
+                        <li><a href="coordinadoras.html">Coordinadoras</a></li>
+                    </ul>
+                </li>
+                <li><a href="queHacemos.html">Qué hacemos</a>
+                    <ul>
+                        <li><a href="actividades.html">Actividades</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                    </ul>
+                </li>
+                <li><a href="voluntariados.html">Voluntariados</a>
+                    <ul>
+                        <li><a href="participar.html">Participar</a></li>
+                    </ul>
+                </li>
+                <li><a href="mas.html">Más</a>
+                    <ul>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contactanos.html">Contacto</a></li>
+                        <li><a href="donaciones.html">Donaciones</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>COORDINADORAS</h2>
+            <div class="flex">
+                <article>
+                    <h2>África Franco Montero</h2>
+                    <figure><img src="../imagenes/coordinadoraA.avif" alt="Imagen de la coordinadora A" class="imgCoord"> </figure>
+                    <p>Con 21 años y 11 años siendo scout, vive el escultismo con ilusión y compromiso. 
+                        Disfruta acompañando a los niños en su crecimiento y creando un ambiente cercano y de confianza.
+                        Le gustan la música, el aire libre, las actividades creativas y todo lo que implique trabajo en equipo. 
+                        Alegre, cercana y muy scout de corazón.</p>
+                </article>
+
+                <article>
+                    <h2>Isabel Gude Gómez</h2>
+                    <figure><img src="../imagenes/coordinadoraI.avif" alt="Imagen de la coordinadora I" class="imgCoord"> </figure>
+                    <p>Tiene 20 años y lleva 12 años en el movimiento scout, creciendo entre campamentos, juegos y aventuras. 
+                        Le encanta estar con los peques, aprender con ellos y hacer que cada actividad sea divertida y especial.
+                        Le apasiona la naturaleza, las rutas, los campamentos y compartir risas en grupo. 
+                        Siempre suma energía positiva y ganas de pasarlo bien.</p>
+                </article>
+            </div>
+                
+            <figure><img src="../imagenes/hormiga.png" alt="Imagen de hormiga"> </figure>
+            
+        </section>
+    </main>
+    
+    <script>
+        let coordinadoras = document.querySelectorAll("article"); // Seleccionamos ambos artículos de coordinadoras
+
+        // Array con los puestos correspondientes a cada coordinadora
+        for (let i = 0; i < coordinadoras.length; i++) {
+            let coordinadora = coordinadoras[i];
+            let titulo = coordinadora.querySelector("h2"); // Seleccionamos el título dentro del artículo para mostrar el mensaje debajo
+
+            let puestos = ["Presidenta", "Vicepresidenta"]; 
+
+            // Creamos una variable local para cada iteración
+            let nombreCoordinadora = puestos[i];
+
+            coordinadora.addEventListener("mouseover", function() { // Añadimos el evento de pasar el ratón
+                this.style.backgroundColor = "#f5d0ff";
+
+                if (!titulo.querySelector("span")) { // Verificamos si ya existe el mensaje para evitar duplicados
+                    let mensaje = document.createElement("span");
+                    mensaje.textContent = "Puesto de " + nombreCoordinadora;
+                    mensaje.style.display = "block";
+                    titulo.appendChild(mensaje); // Agregamos el mensaje
+                }
+            });
+
+            coordinadora.addEventListener("mouseout", function() { // Añadimos el evento de quitar el ratón
+                this.style.backgroundColor = "";
+                this.style.transform = "scale(1)"; // Volvemos al tamaño original
+                let mensaje = titulo.querySelector("span"); // Seleccionamos el mensaje dentro del título para eliminarlo
+                if (mensaje) {
+                    mensaje.remove();
+                }
+            });
+        }
+    </script>
+</body>
+</html>
+
+        

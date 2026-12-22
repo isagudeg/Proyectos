@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <!--AÑADIR MAS METAS-->
+    <title>Grupo Scout Abeloura</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../diseño/general.css">
+    
+</head>
+<body>
+    <header>
+        <figure class="logo"><a href="../index.html"> <img src="../imagenes/logoGrupo.avif" alt="Imagen logo Abeloura" > </a></figure>
+
+
+        <div class="busqueda">
+            <form action="pagCargando.html" method="get">
+                <input type="text" name="busqueda" placeholder="Buscar...">
+                <input type="image" src="../imagenes/lupa.png" alt="Botón de buscar" width="30" class="lupa">
+            </form>
+            <p class="ayuda"><a href="ayuda.html">Ayuda</a></p>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="sobreNosotros.html">Sobre nosotros</a>
+                    <ul>    
+                        <li><a href="sobreNosotros.html#quienesSomos">Quiénes somos</a></li>
+                        <li><a href="sobreNosotros.html#codigoEtico">Código ético</a></li>
+                        <li><a href="coordinadoras.html">Coordinadoras</a></li>
+                    </ul>
+                </li>
+                <li><a href="queHacemos.html">Qué hacemos</a>
+                    <ul>
+                        <li><a href="actividades.html">Actividades</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                    </ul>
+                </li>
+                <li><a href="voluntariados.html">Voluntariados</a>
+                    <ul>
+                        <li><a href="participar.html">Participar</a></li>
+                    </ul>
+                </li>
+                <li><a href="mas.html">Más</a>
+                    <ul>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="contactanos.html">Contacto</a></li>
+                        <li><a href="donaciones.html">Donaciones</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio_actividades py-5">
+            <div class="container contenido-actividades">
+                <h2>ACTIVIDADES</h2>
+
+                <p>
+                    Un grupo scout desarrolla una amplia variedad de actividades educativas, lúdicas y formativas orientadas al crecimiento personal, 
+                    social y cívico de niños y jóvenes. A través del contacto directo con la naturaleza, los scouts participan en acampadas, 
+                    rutas de senderismo, campamentos de verano y actividades al aire libre donde aprenden técnicas de orientación, supervivencia básica, 
+                    cuidado del entorno y trabajo en equipo.
+                </p>
+
+                <p>
+                    Además, se fomenta la convivencia y la cooperación mediante juegos, dinámicas de grupo y proyectos comunitarios que refuerzan valores 
+                    como el respeto, la solidaridad, la responsabilidad y el compromiso social. Todo ello se complementa con acciones de servicio a la comunidad, 
+                    participación en eventos locales y actividades culturales, creando un entorno seguro y motivador.
+                </p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="row">
+                <article class="col-md-4">
+                    <h2>RUTAS</h2>
+                    <figure><img src="../imagenes/rutas.avif" alt="Imagen de rutas"> </figure>
+                    <p>Realizamos rutas en el exterior, aprendemos a orientarnos, a trabajar en equipo y a superar retos mientras disfrutamos de la naturaleza.</p>
+                </article>
+
+                <article class="col-md-4">
+                    <h2>CAMPAMENTOS</h2>
+                    <figure><img src="../imagenes/campamento.avif" alt="Imagen de campamento"> </figure>
+                    <p>Los campamentos son experiencias de convivencia en las que el grupo vive varios días al aire libre, compartiendo tareas, juegos y actividades que fomentan la autonomía y el compañerismo.</p>
+                </article>
+
+                <article class="col-md-4">
+                    <h2>RECICLAJE</h2>
+                    <figure><img src="../imagenes/reciclaje.avif" alt="Imagen de reciclaje"> </figure>
+                    <p>En estas actividades el grupo aprende la importancia del reciclaje y el cuidado del medio ambiente mediante acciones prácticas como la separación de residuos y la reutilización de materiales.</p>
+                </article>
+            </div>
+            <div class="row">
+                <article class="col-md-4">
+                    <h2>PLANTACIONES</h2>
+                    <figure><img src="../imagenes/plantacion.avif" alt="Imagen de plantación"> </figure>
+                    <p>Las actividades de plantación buscan concienciar sobre el respeto a la naturaleza, participando activamente en la siembra de árboles o plantas para mejorar el entorno natural.</p>
+                </article>
+
+                <article class="col-md-4">
+                    <h2>EXCURSIONES</h2>
+                    <figure><img src="../imagenes/excursion.avif" alt="Imagen de excursión"> </figure>
+                    <p>Las excursiónes son salidas de un día en la que el grupo explora un entorno natural o cultural, combinando aprendizaje, ocio y convivencia.</p>
+                </article>
+
+                <article class="col-md-4">
+                    <h2>REUNIONES</h2>
+                    <figure><img src="../imagenes/reuniones.avif" alt="Imagen de reuniones"> </figure>
+                    <p>Las reuniones son encuentros periódicos donde el grupo realiza juegos, talleres y dinámicas educativas que refuerzan los valores scouts y la cohesión del grupo.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container py-5">
+            <h2 class="act_recientes">ACTIVIDADES RECIENTES</h2>
+            <p>Descubre las últimas actividades del grupo scout Abeloura con tan solo pulsar el botón!</p>
+            <p><span id="cargarDatos" class = "boton">Cargar actividades </span> <span id="mas_actividades"></span> </p>
+            <div id = "actividades_recientes" style = "min-height: 400px;"></div>
+        </section>
+            
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+
+        // Variable global para saber qué actividad mostrar, ya que de cada vez se muestra solo una actividad del JSON
+        let indiceActividad = 0;
+
+        document.getElementById("cargarDatos").addEventListener("click", () => cargaJSON()); // Añadimos el evento al botón para cargar los datos
+
+        // Función para cargar el JSON
+        function cargaJSON() {
+            fetch("../datos/actividades.json")
+                .then(r => r.json()) // Promesas
+                .then(jsonObj => muestraJSON(jsonObj));
+        }
+
+        // Función para mostrar la actividad en el HTML
+        function muestraJSON(jsonObj) {
+
+            let contenedor = document.getElementById("actividades_recientes"); // Obtenemos el contenedor donde se mostrarán las actividades
+            contenedor.innerHTML = ""; // Limpiamos el contenedor
+
+            // Seleccionamos la actividad según el índice
+            let act = jsonObj.actividades[indiceActividad];
+
+            // Creamos el artículo
+            let articulo = document.createElement("article");
+            articulo.innerHTML = `
+                <h2 class="row col-md-12">${act.titulo}</h2>
+                
+                <div class="container">
+                    <div class="row">
+                        <img src="${act.imagen}" alt="${act.titulo}" class="col-md-4">
+                        <p class="col-md-8">${act.descripcion}</p>
+                    </div>
+                </div>
+            `;
+
+            contenedor.appendChild(articulo); // Añadimos el artículo al contenedor
+
+            // Añadimos el texto de “Pulsa de nuevo” solo si no estaba
+            let mensajeExtra = document.getElementById("mas_actividades");
+            if (mensajeExtra.textContent === "") {
+                mensajeExtra.textContent = "Pulsa de nuevo para ver más actividades!";
+            }
+
+            // Actualizamos el índice para la próxima vez
+            indiceActividad++;
+            if (indiceActividad >= jsonObj.actividades.length) {
+                indiceActividad = 0; // Volvemos al inicio si llegamos al final
+            }
+        }
+    </script>
+</body>
+</html>

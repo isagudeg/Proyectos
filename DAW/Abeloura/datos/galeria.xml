@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<galeria>
+    <imagen>
+        <src>../imagenes/actividades.avif</src>
+        <titulo>Actividades</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/campamento.avif</src>
+        <titulo>Campamento</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/excursion.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f1.avif</src>
+        <titulo>Campamento</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f2.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f3.avif</src>
+        <titulo>Actividades</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/aside.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/plantacion.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/quienesSomos.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/reciclaje.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/reuniones.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/rutas.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/sandwich.avif</src>
+        <titulo>Actividades</titulo>    
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f4.avif</src>
+        <titulo>Campamento</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f5.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f6.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f7.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f8.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f9.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f10.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f11.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f12.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f13.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f14.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f15.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f16.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f17.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f18.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f19.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f20.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f21.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f22.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+    <imagen>
+        <src>../imagenes/f23.avif</src>
+        <titulo>Excursión</titulo>
+    </imagen>
+
+</galeria>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abeloura Grupo Scout</title>
+    <link rel="stylesheet" href="../diseño/general.css">
+    <link rel="stylesheet" href="../diseño/donaciones.css">
+</head>
+<body>
+    <header>
+        <h1>Apoya al Grupo Scout Abeloura</h1>
+    </header>
+    <main>
+        <h2>Formulario de Donación</h2>
+        <form action="#" method="post">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="cantidad">Cantidad a donar (€):</label>
+            <input type="number" id="cantidad" name="cantidad" min="1" required>
+
+            <label for="metodo">Método de pago:</label>
+            <select id="metodo" name="metodo" required>
+                <option value="">--Selecciona--</option>
+                <option value="tarjeta">Tarjeta de crédito/débito</option>
+                <option value="paypal">PayPal</option>
+                <option value="transferencia">Transferencia bancaria</option>
+            </select>
+
+            <label for="mensaje">Mensaje opcional:</label>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+            <button type="submit">Donar</button>
+        </form>
+    </main>
+</body>
+</html>

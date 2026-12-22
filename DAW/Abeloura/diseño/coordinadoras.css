@@ -1,0 +1,52 @@
+
+
+.imgCoord {
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+h2 {
+    padding: 20px 0 0 20px;
+}
+
+article p {
+    margin-top: 25px;
+}
+
+article {
+    margin: 50px;
+    padding: 20px;
+}
+
+article figure {
+    display: flex;
+    justify-content: center;
+}
+
+/* flex para mostrar las coordinadoras en fila o columna dependiendo del tamaño de la pantalla */
+.flex {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: stretch;
+    justify-content: space-around;
+}
+
+.flex h2{
+    text-align: center;
+}
+
+/* En pantallas grandes, mostrar las coordinadoras en fila */
+@media (min-width: 992px) {
+    .flex {
+        flex-direction: row;
+    }    
+}
+
+/* En pantallas pequeñas, mostrar las coordinadoras en columna */
+@media (max-width: 991px) {
+    .flex {
+        flex-direction: column;
+    }
+}

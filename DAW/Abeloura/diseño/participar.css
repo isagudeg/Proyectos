@@ -1,0 +1,64 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5d0ff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: #8f1eae;
+    color: #f5d0ff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Contenedor del formulario */
+main {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #f5d0ff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px #aaa;
+}
+
+/* Títulos */
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* Etiquetas y campos */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Botón de envío */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #8f1eae;
+    color: #f5d0ff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6d158a;
+}
